@@ -29,21 +29,3 @@ ns_filtering = function(df, kept){
 result <- ns_filtering(dataset, 0.25)
 print(result)
 saveRDS(result, "nsFilteredVector.rds")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
